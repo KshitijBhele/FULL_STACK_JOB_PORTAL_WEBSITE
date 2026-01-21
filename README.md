@@ -93,4 +93,5 @@ Open `http://localhost:5173`.
 - Register as `applicant` to apply to jobs.
 
 # Flow Chart
-<img width="1219" height="713" alt="image" src="https://github.com/user-attachments/assets/8b251426-8c0e-4d5c-9d4f-ee765be14d3d" />
+<img width="1089" height="645" alt="image" src="https://github.com/user-attachments/assets/5e5ed25b-12e5-44bb-bcf5-50c2dcb5a5ec" />
+
