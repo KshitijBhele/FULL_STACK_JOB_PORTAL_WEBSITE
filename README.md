@@ -92,5 +92,5 @@ Open `http://localhost:5173`.
 - Register as user with role `employer` to create jobs.
 - Register as `applicant` to apply to jobs.
 
-#Flow Chart
+# Flow Chart
 <img width="1219" height="713" alt="image" src="https://github.com/user-attachments/assets/8b251426-8c0e-4d5c-9d4f-ee765be14d3d" />
